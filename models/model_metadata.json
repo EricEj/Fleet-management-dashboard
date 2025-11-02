@@ -1,0 +1,67 @@
+{
+  "model_type": "Gradient Boosting",
+  "test_mae": 7.561213926647128,
+  "test_r2": 0.8713354385962154,
+  "training_samples": 1600,
+  "testing_samples": 400,
+  "features": [
+    "mileage",
+    "days_since_last_service",
+    "engine_hours",
+    "fuel_efficiency_mpg",
+    "avg_speed_mph",
+    "vehicle_age_years",
+    "engine_temp_avg_f",
+    "oil_quality_percent",
+    "brake_wear_percent",
+    "tire_pressure_psi",
+    "battery_voltage"
+  ],
+  "feature_importance": [
+    {
+      "feature": "days_since_last_service",
+      "importance": 0.3256744532922314
+    },
+    {
+      "feature": "mileage",
+      "importance": 0.3130835134625465
+    },
+    {
+      "feature": "engine_hours",
+      "importance": 0.13227821394833555
+    },
+    {
+      "feature": "vehicle_age_years",
+      "importance": 0.10279774564655346
+    },
+    {
+      "feature": "oil_quality_percent",
+      "importance": 0.05544500196601559
+    },
+    {
+      "feature": "brake_wear_percent",
+      "importance": 0.02087575510781017
+    },
+    {
+      "feature": "engine_temp_avg_f",
+      "importance": 0.01713776014807223
+    },
+    {
+      "feature": "fuel_efficiency_mpg",
+      "importance": 0.011544558838865352
+    },
+    {
+      "feature": "battery_voltage",
+      "importance": 0.008353490714003197
+    },
+    {
+      "feature": "avg_speed_mph",
+      "importance": 0.006898380984411652
+    },
+    {
+      "feature": "tire_pressure_psi",
+      "importance": 0.00591112589115498
+    }
+  ],
+  "trained_date": "2025-10-26T23:06:05.407649"
+}
